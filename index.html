@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0d4f8f">
+<meta name="description" content="Feeding Mania 5: an endless eat-and-grow ocean arcade game with a co-op roguelike labyrinth. Eat smaller fish, outgrow the food chain, mutate and dive deeper.">
+<title>Feeding Mania 5</title>
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/fredoka-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="ui">
+  <div id="screen" class="screen"></div>
+  <div id="toasts"></div>
+  <button id="pauseBtn" type="button" aria-label="Pause"><i></i><i></i></button>
+  <div id="touch">
+    <button id="tAbil" type="button" aria-label="Special move">★</button>
+    <button id="tDash" type="button" aria-label="Dash">DASH</button>
+  </div>
+</div>
+<div id="fade"></div>
+<div id="card"></div>
+<noscript><div class="noscript">Feeding Mania 5 needs JavaScript to run.</div></noscript>
+
+<script src="js/util.js"></script>
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/save.js"></script>
+<script src="js/input.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/bg.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/dungeon/gen.js"></script>
+<script src="js/dungeon/sim.js"></script>
+<script src="js/dungeon/net.js"></script>
+<script src="js/dungeon/drender.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/dungeon/mode.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Feeding Mania 5",
+  "short_name": "Feeding Mania",
+  "description": "An endless eat-and-grow ocean arcade game.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#06243f",
+  "theme_color": "#0d4f8f",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
